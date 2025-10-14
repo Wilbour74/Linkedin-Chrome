@@ -1,7 +1,7 @@
 # 🔍 LinkedIn Profile Scraper
 
 Extension Chrome pour extraire et analyser les données des profils LinkedIn avec sauvegarde automatique dans Supabase.
-
+Fait par Wilfried Bourgignon et Le-Savio NGUYEN
 ## 📋 Table des matières
 
 - [Fonctionnalités](#-fonctionnalités)
