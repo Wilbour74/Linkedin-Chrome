@@ -52,7 +52,7 @@ Extension Chrome pour extraire et analyser les données des profils LinkedIn ave
 
 ```bash
 # Cloner le repository ou télécharger les fichiers
-git clone [URL_DU_REPO]
+git clone [[URL_DU_REPO]](https://github.com/Wilbour74/Linkedin-Chrome.git)
 cd linkedin-profile-scraper
 ```
 
